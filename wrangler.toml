@@ -1,0 +1,12 @@
+name = "oneoscloud"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "ONEOS_VM"
+class_name = "OneOSVirtualMachine"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["OneOSVirtualMachine"]
