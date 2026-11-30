@@ -92,7 +92,6 @@ export default {
       const id = env.ONEOS_VM.idFromName(vmId);
       const stub = env.ONEOS_VM.get(id);
 
-      // Inicializa o Durable Object da VM em memória
       await stub.fetch(new Request(`${url.origin}/vm/${vmId}/init`, { method: "POST" }));
 
       const vmHttpsUrl = `${url.origin}/vm/${vmId}`;
@@ -479,3 +478,4 @@ function renderPortalHTML() {
     </div>
   </div>
   <script type="module">
+    const createBtn = document.getElementById("create
