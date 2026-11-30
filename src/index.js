@@ -354,7 +354,7 @@ export class OneOSVirtualMachine {
 
     const svg = [
       '<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">',
-      "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#060b19\"/><stop offset=\"50%\" stop-color=\"#0f2544\"/><stop offset=\"100%\" stop-color=\"#091122\"/></linearGradient></defs>",
+      '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060b19"/><stop offset="50%" stop-color="#0f2544"/><stop offset="100%" stop-color="#091122"/></linearGradient></defs>',
       '<rect width="1280" height="720" fill="url(#bg)"/>',
       `<text x="1256" y="34" text-anchor="end" fill="#64748b" font-size="13" font-family="monospace">OneOS Cloud (PSL-CF) | 720p 30FPS | Frame #${this.frameCount}</text>`,
       `<text x="1256" y="54" text-anchor="end" fill="#475569" font-size="12" font-family="monospace">UUIDv7: ${escapeXml(s.vmId)}</text>`,
@@ -461,4 +461,4 @@ function renderClientViewerHTML(vmId) {
     ".url-bar{display:flex;gap:6px;flex:1;min-width:240px;max-width:500px}",
     ".url-bar input{flex:1;padding:7px 10px;border-radius:6px;border:1px solid #334155;background:#020617;color:#f8fafc;font-size:13px}",
     ".url-bar button,.copy-btn{padding:7px 12px;border-radius:6px;border:none;background:#2563eb;color:#fff;font-weight:600;cursor:pointer;font-size:13px}",
-    ".screen-wrap{width:100%;max-width:1280px;aspect-ratio:16/9;background:#000;border:2
+    ".screen-wrap{width:100%;max-width:1280px;aspect-ratio:16/9;background:#000;border:2px solid #1e293b;borde
